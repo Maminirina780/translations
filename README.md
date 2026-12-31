@@ -57,6 +57,7 @@ claims no expertise beyond English.
 | ko     | Korean              | 4.0.2   | [codeigniter-kr][kr]   | codeigniter-kr
 | lt     | Lithuanian          | 4.0.2   | [dgvirtual][lt]        | Donatas Glodenis
 | lv     | Latvian             | 4.0.3   | [davislasis][lv]       | Dāvis Lasis
+| mg     | Malagasy            | 4.x     | **Pending review**     | Pending approval
 | ml     | Malayalam           | 4.0.3   | [rakheshthayyur][ml]   | Rakhesh Thayyur
 | mr     | Marathi             | 4.7.2   | [atharvagitaye][mr]    | Atharva Gitaye
 | nl     | Dutch               | 4.0.3   | [JohanSmolders][nl]    | JohanSmolders

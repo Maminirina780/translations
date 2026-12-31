@@ -59,6 +59,7 @@ abstract class AbstractTranslationTestCase extends TestCase
         KoreanTranslationTest::class             => 'ko',
         LithuanianTranslationTest::class         => 'lt',
         LatvianTranslationTest::class            => 'lv',
+        MalagasyTranslationTest::class           => 'mg',
         MalayalamTranslationTest::class          => 'ml',
         MarathiTranslationTest::class            => 'mr',
         DutchTranslationTest::class              => 'nl',

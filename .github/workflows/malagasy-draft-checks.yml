@@ -1,0 +1,30 @@
+name: Malagasy locale draft checks
+on:
+  push:
+    branches:
+      - test/malagasy-translation
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: '8.3'
+          extensions: intl, mbstring
+          coverage: none
+      - name: Lint Malagasy language files
+        run: |
+          find Language/mg -type f -name '*.php' -print0 | xargs -0 -n1 php -l
+          php -l tests/Language/MalagasyTranslationTest.php
+          php -l tests/Language/AbstractTranslationTestCase.php
+      - name: Install project dependencies
+        run: composer update --no-interaction --prefer-dist
+      - name: Test Malagasy locale
+        run: vendor/bin/phpunit --filter MalagasyTranslationTest
